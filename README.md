@@ -1,2 +1,2 @@
-# Junnie-s-resume
+# Junnie-resume
 我的作品與學習歷程
